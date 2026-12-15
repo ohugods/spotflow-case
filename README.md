@@ -69,7 +69,7 @@ flowchart LR
 
 ## Stack
 
-`TypeScript` · `Node.js` · `Prisma` · `PostgreSQL` · `React` · scheduled workers · `Stripe` · `Mercado Pago` · `Model Context Protocol` · contract & e2e tests
+`TypeScript` · `Node.js` · `Prisma` · `PostgreSQL` · scheduled workers · `Stripe` · `Mercado Pago` · `Model Context Protocol` · contract & e2e tests
 
 ## Status
 
